@@ -1,1 +1,1 @@
-Caricare index.html, orsi.glb e i sei FBX nella stessa cartella. Versione sperimentale: retargeting in browser, rotazioni adattate, traslazioni originali del modello preservate. Richiede Internet per Three.js. Verificare visivamente ogni animazione.
+Orsi 4.0 - laboratorio autonomo. Caricare tutti i file nella root del repository Orsi. Aprire ?v=4.0. Memoria locale, nessuna IA generativa o connessione a Noi3. Voce dopo interazione utente.
