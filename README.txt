@@ -1,0 +1,1 @@
+Caricare index.html, orsi.glb e i sei FBX nella stessa cartella. Versione sperimentale: retargeting in browser, rotazioni adattate, traslazioni originali del modello preservate. Richiede Internet per Three.js. Verificare visivamente ogni animazione.
