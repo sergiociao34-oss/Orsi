@@ -1,1 +1,2 @@
-Orsi 5.0 - Caricare tutti i 9 file nella root GitHub Pages. Aprire con Chrome aggiornato, Wi-Fi, attivare IA locale. WebGPU e shader-f16 richiesti. Modelli scaricati al primo uso. Conversazioni locali cancellabili. Test sul telefono necessario.
+Orsì 6.0 – Anima Digitale
+Caricare i nove file nella root del laboratorio GitHub. Qwen 1,5B predefinito, download automatico; impostazioni per riprovare o usare 0,5B. Memoria e diario locali, non autenticati: non inserire dati riservati su dispositivi condivisi. Nessun collegamento a Noi³. Emozioni simulate, non coscienza. Test sul telefono necessario.
