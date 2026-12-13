@@ -1,1 +1,2 @@
-Orsì 6.1 Turbo. Caricare i 9 file nella radice del laboratorio. Modello rapido 0,5B predefinito; 1,5B opzionale. Rendering sospeso durante generazione; iniziative locali leggere. Memoria precedente conservata. Nessun dato Noi³ collegato. Test Android necessario.
+Orsì 6.2 – Intelligenza evoluta
+Caricare tutti i nove file nella root del repository Orsi. Risposte rapide preprogrammate per intenti semplici; altre domande via Qwen locale. Misura prima parola e tempo totale. Nessuna garanzia di latenza. Memoria locale non autenticata.
