@@ -1,1 +1,1 @@
-Orsi 4.0 - laboratorio autonomo. Caricare tutti i file nella root del repository Orsi. Aprire ?v=4.0. Memoria locale, nessuna IA generativa o connessione a Noi3. Voce dopo interazione utente.
+Orsi 5.0 - Caricare tutti i 9 file nella root GitHub Pages. Aprire con Chrome aggiornato, Wi-Fi, attivare IA locale. WebGPU e shader-f16 richiesti. Modelli scaricati al primo uso. Conversazioni locali cancellabili. Test sul telefono necessario.
